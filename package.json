@@ -1,0 +1,25 @@
+{
+  "name": "auto-capture",
+  "version": "1.0.0",
+  "description": "Automatic screenshot tool that captures on click and navigation events",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "active-win": "^9.0.0",
+    "chalk": "^5.4.1",
+    "commander": "^14.0.0",
+    "playwright": "^1.50.1",
+    "screenshot-desktop": "^1.15.0",
+    "uiohook-napi": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
